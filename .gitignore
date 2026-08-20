@@ -1,0 +1,7 @@
+data/
+__pycache__
+venv
+venv_modern_new
+.env
+/evaluation/__pycache__
+main_delete.py
