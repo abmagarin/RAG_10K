@@ -35,7 +35,6 @@ De acuerdo con el esquema del proyecto, la estructura de directorios es la sigui
 ### Requisitos previos
 + Python 3.10+
 + Cuentas activas y claves de API para
-  - OpenAI API Key (Modelos principales y métricas de evaluación)
   - Groq API Key (Modelos de inferencia rápidos alternativos)
  
 ### Configuración del entorno
@@ -59,7 +58,6 @@ Crea un archivo .env en la raíz del proyecto con la siguiente configuración ob
 SEC_USER_AGENT="Tu Nombre (tu_email@ejemplo.com)"
 
 # Claves de LLMs
-OPENAI_API_KEY=tu_openai_api_key
 GROQ_API_KEY=tu_groq_api_key
 ```
 
@@ -74,5 +72,5 @@ python main.py
 ### Consultas al sistema RAG
 Para hacer preguntas financieras a los documentos ingeridos, puedes utilizar el script de preguntas que invoca a la función ask_model. Detectará automáticamente de qué empresa estás hablando para aplicar un filtro CIK.
 ```
-python src/rag/ask.py
+python -m src.rag.ask
 ```
