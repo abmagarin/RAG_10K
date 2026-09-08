@@ -37,7 +37,7 @@ def detectar_filtro_empresa(pregunta, llm):
     return None
 
 def ask_model(pregunta = "¿Cuales han sido los mayores retos de apple este 2025?"):
-    llm = sum.inicializar_llm_openai()
+    llm = sum.inicializar_llm()
     filtro_dinamico = detectar_filtro_empresa(pregunta, llm)
 
     retriever = vec.inicializar_retriever(filtro_metadatos=filtro_dinamico)
@@ -110,4 +110,4 @@ def ask_model(pregunta = "¿Cuales han sido los mayores retos de apple este 2025
 
     return resultado
 
-ask_model("Analyzing Apple's physical assets at the end of fiscal year 2025, what specific category of 'Property, Plant and Equipment' received the most investment, and what was the exact total depreciation expense during that same fiscal year?")
+ask_model("What's apple's best selling product each year?")
